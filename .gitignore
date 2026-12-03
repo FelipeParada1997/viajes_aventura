@@ -1,0 +1,99 @@
+# ========================================
+# Entornos virtuales
+# ========================================
+.venv/
+venv/
+env/
+ENV/
+
+
+# ========================================
+# Variables de entorno y credenciales
+# ========================================
+.env
+.env.*
+!.env.example
+
+.my.cnf
+.mylogin.cnf
+
+
+# ========================================
+# Archivos generados por Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# ========================================
+# Pruebas, cobertura y análisis
+# ========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+.mypy_cache/
+.pyright/
+.pytype/
+.ruff_cache/
+.tox/
+.nox/
+
+
+# ========================================
+# Empaquetado y compilación
+# ========================================
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+
+# ========================================
+# Respaldos y exportaciones de MySQL
+# Guardar las copias de la BD aquí
+# ========================================
+backups/
+respaldos/
+dumps/
+
+*.sql.gz
+*.sql.zip
+
+
+# ========================================
+# Registros y archivos temporales
+# ========================================
+logs/
+*.log
+
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+
+# ========================================
+# Configuración local de editores
+# ========================================
+.vscode/
+.idea/
+
+
+# ========================================
+# Archivos del sistema operativo
+# ========================================
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
